@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="ChavesAutoBarros" width="250"/>
+</p>
+
 # ChavesAutoBarros
 
 Especialistas em Programação e Cópia de Chaves Automotivas 🚗🔑
